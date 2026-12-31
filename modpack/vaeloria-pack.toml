@@ -1,0 +1,21 @@
+[pack]
+id = "vaeloria_rpg"
+name = "Dư Âm Đại Lục: Vaeloria RPG (Horizon 26.4.1)"
+version = "0.1.0-vertical-slice"
+game = "26.4.1"
+horizon_commit = "fbf1ec3bd1fa6b7749fb4e9c66f58f94a2e6c5b6"
+mode = "singleplayer"
+language = "vi_vn"
+
+[custom_mods]
+vaeloria = "mods/vaeloria"
+
+[curated_horizon_mods]
+architecture = ["dawnoftime_jp", "clutter", "cortinas", "yungsbridges"]
+combat_feel = ["papillon_combat", "bodymotion", "betterhurtcam", "elytraslot", "jeremyseqsdamageindicators", "dmyxs_mob_health_bars", "detailabreconst"]
+rpg_exploration = ["farmersdelight", "trinkets", "artifacts", "sophisticatedcore", "radiantgear", "betterdungeons", "betterstrongholds"]
+ui_atmosphere = ["minimap_worldmap_waypoints_reworked", "jade_port", "appleskin_plus", "zoomify_port", "polytone_plus"]
+
+[shaders]
+default = "papillon_shaders"
+alternatives = ["softlight", "choclite", "rphoton"]

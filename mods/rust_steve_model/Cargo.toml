@@ -1,0 +1,9 @@
+[package]
+name = "mod-rust-steve-model"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Rust Steve Model — Clean-Room Native Rust Bedrock 1.12+ 3D Player & Companion Model Engine for Horizon 26.4.1"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

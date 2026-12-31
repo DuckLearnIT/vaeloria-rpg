@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "memory_echoes": [
+    {
+      "id": "echo_deepwell_01",
+      "dungeon": "deepwell_catacombs",
+      "floor": 1,
+      "title_key": "vl.codex.echo1.title",
+      "body_key": "vl.codex.echo1.body",
+      "voice_key": "echo_dw_01",
+      "insight_reward": "echo_listener_1"
+    },
+    {
+      "id": "echo_deepwell_02",
+      "dungeon": "deepwell_catacombs",
+      "floor": 1,
+      "title_key": "vl.codex.echo2.title",
+      "body_key": "vl.codex.echo2.body",
+      "voice_key": "echo_dw_02",
+      "secret_behind_cracked_wall": true
+    },
+    {
+      "id": "echo_deepwell_03",
+      "dungeon": "deepwell_catacombs",
+      "floor": 2,
+      "title_key": "vl.codex.echo3.title",
+      "body_key": "vl.codex.echo3.body",
+      "voice_key": "echo_dw_03"
+    },
+    {
+      "id": "echo_deepwell_04",
+      "dungeon": "deepwell_catacombs",
+      "floor": 2,
+      "title_key": "vl.codex.echo4.title",
+      "body_key": "vl.codex.echo4.body",
+      "voice_key": "echo_dw_04"
+    },
+    {
+      "id": "echo_deepwell_05",
+      "dungeon": "deepwell_catacombs",
+      "floor": 3,
+      "title_key": "vl.codex.echo5.title",
+      "body_key": "vl.codex.echo5.body",
+      "voice_key": "echo_dw_05",
+      "reveals_cassian_clue": true
+    }
+  ],
+  "scenic_sketches": [
+    { "id": "sketch_solbrook_overlook", "region": "solbrook_border", "pos": [520, 78, 480], "title_key": "vl.sketch.solbrook" },
+    { "id": "sketch_kazenori_karst", "region": "kazenori", "pos": [1080, 96, 120], "title_key": "vl.sketch.kazenori" },
+    { "id": "sketch_qasir_harbor", "region": "qasir", "pos": [-1150, 74, 140], "title_key": "vl.sketch.qasir" },
+    { "id": "sketch_skjold_aurora", "region": "skjold", "pos": [80, 108, -1120], "title_key": "vl.sketch.skjold" },
+    { "id": "sketch_aether_spire", "region": "aether_rift", "pos": [0, 120, 320], "title_key": "vl.sketch.aether" }
+  ]
+}

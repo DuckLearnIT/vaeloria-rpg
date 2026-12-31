@@ -1,0 +1,20 @@
+# Rust build outputs
+/target/
+mods/*/target/
+mods/*/.horizon/
+Cargo.lock
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated archives & third-party datapacks (rebuilt via tools/install_or_rebuild.ps1 or downloaded from Modrinth)
+modpack/vaeloria_assets.zip
+modpack/datapacks/*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.env

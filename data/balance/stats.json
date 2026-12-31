@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "base": {
+    "hp": 100.0,
+    "stamina": 100.0,
+    "mana": 80.0,
+    "atk": 12.0,
+    "def": 10.0,
+    "crit_chance": 0.08,
+    "crit_multiplier": 1.5,
+    "parry_window_ms": 220,
+    "dodge_iframe_ms": 250,
+    "dodge_stamina_cost": 20.0,
+    "stagger_multiplier": 1.6,
+    "stagger_duration_ms": 3000
+  },
+  "per_point": {
+    "str_phys_atk": 2.0,
+    "str_stagger_pct": 0.03,
+    "agi_crit_chance": 0.015,
+    "agi_attack_speed_pct": 0.01,
+    "int_magic_atk": 2.5,
+    "int_max_mana": 8.0,
+    "vit_hp": 12.0,
+    "vit_stamina": 6.0,
+    "vit_def": 1.5,
+    "wil_magic_resist": 1.5,
+    "wil_mana_regen_pct": 0.05,
+    "wil_parry_window_ms": 4
+  },
+  "combat": {
+    "avg_attacks_per_sec": 1.35,
+    "hitstop_parry_ms": 50,
+    "parry_stamina_refund": 15.0,
+    "backstab_multiplier": 2.1,
+    "backstab_dagger_rapier_bonus": 0.45,
+    "overdrive_damage_bonus": 0.45,
+    "overdrive_recoil_hp_pct": 0.08,
+    "air_sigil_slowmo_scale": 0.30
+  },
+  "death_penalty": {
+    "keep_all_items": true,
+    "gold_loss_pct": 0.10,
+    "recoverable_drop": true,
+    "respawn_at_nearest_shrine": true
+  },
+  "xp_curve": {
+    "max_level": 45,
+    "points_per_level": 3,
+    "base_xp": 120,
+    "exponent": 1.58
+  },
+  "mob_scaling": {
+    "hp_base": 165.0,
+    "hp_per_lv": 21.5,
+    "def_base": 10.0,
+    "def_per_lv": 2.2,
+    "atk_base": 30.0,
+    "atk_per_lv": 8.4,
+    "elite_hp_mult": 2.8,
+    "boss_hp_mult": 23.0,
+    "boss_def_mult": 1.22,
+    "superboss_hp_mult": 34.0
+  }
+}

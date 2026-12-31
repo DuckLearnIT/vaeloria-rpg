@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "aptitude_grades": {
+    "S": { "mastery_rate": 1.50, "resource_cost_mult": 0.80, "sigil_tolerance": 1.35, "nghich_mach_eligible": false },
+    "A": { "mastery_rate": 1.25, "resource_cost_mult": 0.90, "sigil_tolerance": 1.15, "nghich_mach_eligible": false },
+    "B": { "mastery_rate": 1.00, "resource_cost_mult": 1.00, "sigil_tolerance": 1.00, "nghich_mach_eligible": false },
+    "C": { "mastery_rate": 0.56, "resource_cost_mult": 1.15, "sigil_tolerance": 0.82, "nghich_mach_eligible": true }
+  },
+  "branches": [
+    {
+      "id": "greatsword",
+      "path": "sword",
+      "name_key": "vl.branch.greatsword",
+      "cultural_region": "skjold",
+      "core_mechanic": "charge_cleave_stagger",
+      "nghich_mach_skill": {
+        "id": "khinh_trong_nhi_the",
+        "name_key": "vl.nm.khinh_trong_nhi_the",
+        "desc_key": "vl.nm.khinh_trong_nhi_the.desc",
+        "attack_speed_bonus": 0.35,
+        "keep_full_stagger": true
+      }
+    },
+    {
+      "id": "willow_blade",
+      "path": "sword",
+      "name_key": "vl.branch.willow_blade",
+      "cultural_region": "kazenori",
+      "core_mechanic": "chain_parry_zero_stamina_riposte",
+      "nghich_mach_skill": {
+        "id": "cuong_lieu_chuyen_the",
+        "name_key": "vl.nm.cuong_lieu_chuyen_the",
+        "desc_key": "vl.nm.cuong_lieu_chuyen_the.desc",
+        "parry_shockwave_stagger": 55.0
+      }
+    },
+    {
+      "id": "rapier",
+      "path": "sword",
+      "name_key": "vl.branch.rapier",
+      "cultural_region": "qasir",
+      "core_mechanic": "pierce_dash_bleed_crit",
+      "nghich_mach_skill": {
+        "id": "huyet_cham_xuyen_tam",
+        "name_key": "vl.nm.huyet_cham_xuyen_tam",
+        "desc_key": "vl.nm.huyet_cham_xuyen_tam.desc",
+        "ignore_def_pct": 0.40
+      }
+    },
+    {
+      "id": "dual_daggers",
+      "path": "sword",
+      "name_key": "vl.branch.dual_daggers",
+      "cultural_region": "aurelia",
+      "core_mechanic": "rapid_flurry_backstab_reposition",
+      "nghich_mach_skill": {
+        "id": "anh_song_doat_menh",
+        "name_key": "vl.nm.anh_song_doat_menh",
+        "desc_key": "vl.nm.anh_song_doat_menh.desc",
+        "stealth_reset_on_kill": true
+      }
+    },
+    {
+      "id": "offensive_magic",
+      "path": "mage",
+      "name_key": "vl.branch.offensive_magic",
+      "cultural_region": "qasir",
+      "core_mechanic": "elemental_burst_reactions",
+      "nghich_mach_skill": {
+        "id": "huyen_hanh_pha_mach",
+        "name_key": "vl.nm.huyen_hanh_pha_mach",
+        "desc_key": "vl.nm.huyen_hanh_pha_mach.desc",
+        "wild_magic_controlled": true
+      }
+    },
+    {
+      "id": "ward_magic",
+      "path": "mage",
+      "name_key": "vl.branch.ward_magic",
+      "cultural_region": "skjold",
+      "core_mechanic": "aether_shield_reflect_temp_terrain",
+      "nghich_mach_skill": {
+        "id": "thach_giap_phan_chan",
+        "name_key": "vl.nm.thach_giap_phan_chan",
+        "desc_key": "vl.nm.thach_giap_phan_chan.desc",
+        "reflect_damage_pct": 0.75
+      }
+    },
+    {
+      "id": "healing_magic",
+      "path": "mage",
+      "name_key": "vl.branch.healing_magic",
+      "cultural_region": "aurelia",
+      "core_mechanic": "restore_cleanse_party_surge",
+      "nghich_mach_skill": {
+        "id": "sinh_tu_nghich_chuyen",
+        "name_key": "vl.nm.sinh_tu_nghich_chuyen",
+        "desc_key": "vl.nm.sinh_tu_nghich_chuyen.desc",
+        "overheal_converts_to_blade_damage": true
+      }
+    },
+    {
+      "id": "life_magic",
+      "path": "mage",
+      "name_key": "vl.branch.life_magic",
+      "cultural_region": "kazenori",
+      "core_mechanic": "secret_sense_echo_listen_cloudstep_climate",
+      "nghich_mach_skill": {
+        "id": "kiem_tam_thong_vat",
+        "name_key": "vl.nm.kiem_tam_thong_vat",
+        "desc_key": "vl.nm.kiem_tam_thong_vat.desc",
+        "cut_illusions_and_restore_mana": true
+      }
+    }
+  ],
+  "air_sigils": [
+    {
+      "id": "flame_arc",
+      "branch": "offensive_magic",
+      "element": "fire",
+      "hex_nodes": [0, 2, 4],
+      "key_combo": ["Z", "X", "Z"],
+      "mana_cost": 18,
+      "forms": {
+        "forward": "fire_lance",
+        "circle": "flame_ring_aoe",
+        "down": "scorch_fissure_updraft",
+        "up": "ember_flare_reveal"
+      }
+    },
+    {
+      "id": "frost_veil",
+      "branch": "offensive_magic",
+      "element": "ice",
+      "hex_nodes": [1, 3, 5],
+      "key_combo": ["X", "C", "X"],
+      "mana_cost": 18,
+      "forms": {
+        "forward": "ice_spear",
+        "circle": "frost_nova_slow",
+        "down": "ice_bridge_6s",
+        "up": "hail_shard_drop"
+      }
+    },
+    {
+      "id": "aether_ward",
+      "branch": "ward_magic",
+      "element": "wind",
+      "hex_nodes": [0, 1, 2, 3],
+      "key_combo": ["C", "Z", "C"],
+      "mana_cost": 22,
+      "forms": {
+        "forward": "force_push_parry",
+        "circle": "dome_barrier",
+        "down": "stone_wall_4blocks",
+        "up": "updraft_pillar"
+      }
+    },
+    {
+      "id": "mending_drop",
+      "branch": "healing_magic",
+      "element": "water",
+      "hex_nodes": [0, 3, 5],
+      "key_combo": ["Z", "C", "Z"],
+      "mana_cost": 24,
+      "forms": {
+        "forward": "heal_companion_beam",
+        "circle": "self_heal_cleanse",
+        "down": "sanctuary_pool_6s",
+        "up": "cleansing_rain_reveal"
+      }
+    },
+    {
+      "id": "life_echo_sense",
+      "branch": "life_magic",
+      "element": "wind",
+      "hex_nodes": [0, 2, 3, 5],
+      "key_combo": ["X", "Z", "C"],
+      "mana_cost": 12,
+      "forms": {
+        "forward": "thinh_vong_memory_echo",
+        "circle": "dieu_hoa_climate_shield",
+        "down": "buoc_may_platform_6s",
+        "up": "mat_tam_mach_secret_pulse"
+      }
+    }
+  ],
+  "resonance_weaves": [
+    {
+      "id": "tinh_thuy_lieu_kiem",
+      "primary_branch": "willow_blade",
+      "secondary_branch": "life_magic",
+      "name_key": "vl.weave.tinh_thuy_lieu_kiem",
+      "effect": "parry_unleashes_slowing_water_ripple_2500ms"
+    },
+    {
+      "id": "thach_ket_trong_kiem",
+      "primary_branch": "greatsword",
+      "secondary_branch": "ward_magic",
+      "name_key": "vl.weave.thach_ket_trong_kiem",
+      "effect": "charged_slam_raises_rear_stone_shield"
+    },
+    {
+      "id": "tat_bo_loi_anh",
+      "primary_branch": "rapier",
+      "secondary_branch": "offensive_magic",
+      "name_key": "vl.weave.tat_bo_loi_anh",
+      "effect": "dodge_leaves_explosive_lightning_afterimage"
+    },
+    {
+      "id": "y_mach_song_doan",
+      "primary_branch": "dual_daggers",
+      "secondary_branch": "healing_magic",
+      "name_key": "vl.weave.y_mach_song_doan",
+      "effect": "backstab_heals_self_and_companion_12pct"
+    }
+  ]
+}

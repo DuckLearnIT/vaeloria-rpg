@@ -1,0 +1,21 @@
+{
+  "voice.garrick_01": { "sounds": ["vaeloria:voice/garrick_01"] },
+  "voice.garrick_02": { "sounds": ["vaeloria:voice/garrick_02"] },
+  "voice.lyra_01": { "sounds": ["vaeloria:voice/lyra_01"] },
+  "voice.lyra_02": { "sounds": ["vaeloria:voice/lyra_02"] },
+  "voice.lyra_03": { "sounds": ["vaeloria:voice/lyra_03"] },
+  "voice.vaelen_01": { "sounds": ["vaeloria:voice/vaelen_01"] },
+  "voice.vaelen_02": { "sounds": ["vaeloria:voice/vaelen_02"] },
+  "voice.vaelen_03": { "sounds": ["vaeloria:voice/vaelen_03"] },
+  "voice.echo_dw_01": { "sounds": ["vaeloria:voice/echo_dw_01"] },
+  "voice.echo_dw_02": { "sounds": ["vaeloria:voice/echo_dw_02"] },
+  "voice.echo_dw_03": { "sounds": ["vaeloria:voice/echo_dw_03"] },
+  "voice.echo_dw_04": { "sounds": ["vaeloria:voice/echo_dw_04"] },
+  "voice.echo_dw_05": { "sounds": ["vaeloria:voice/echo_dw_05"] },
+  "music.solbrook.town": { "sounds": [{ "name": "vaeloria:music/solbrook/town", "stream": true }] },
+  "music.solbrook.explore_day": { "sounds": [{ "name": "vaeloria:music/solbrook/explore_day", "stream": true }] },
+  "music.solbrook.explore_night": { "sounds": [{ "name": "vaeloria:music/solbrook/explore_night", "stream": true }] },
+  "music.solbrook.campfire": { "sounds": [{ "name": "vaeloria:music/solbrook/campfire", "stream": true }] },
+  "music.combat.normal": { "sounds": [{ "name": "vaeloria:music/combat/normal", "stream": true }] },
+  "music.combat.boss_vaelen": { "sounds": [{ "name": "vaeloria:music/combat/boss_vaelen", "stream": true }] }
+}

@@ -1,0 +1,14 @@
+id = "vaeloria"
+name = "Dư Âm Đại Lục: Vaeloria RPG"
+version = "0.1.0"
+authors = ["Vaeloria Team"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+description = "Mod RPG thế giới mở cố định 5 miền văn hóa × sự ngẫu nhiên Minecraft: 8 nhánh Kiếm–Pháp, Thiên Phú & Nghịch Mạch, Vẽ Ấn Không Trung (Slow-Mo), Rèn Lắp Ráp, 4 Bạn đồng hành, Hầm ngục Ký ức 3D và Cốt truyện 5 Chương."
+
+[native]
+game = "26.4.1"
+horizon = "fbf1ec3bd1fa6b7749fb4e9c66f58f94a2e6c5b6"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

@@ -1,0 +1,9 @@
+[package]
+name = "mod-vaeloria"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Dư Âm Đại Lục: Vaeloria — Full Singleplayer RPG Mod for Horizon 26.4.1"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

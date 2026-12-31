@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "dialogues": [
+    {
+      "id": "dlg_garrick",
+      "speaker_name_key": "vl.npc.garrick.name",
+      "speaker_voice": "garrick",
+      "portrait_id": "garrick",
+      "nodes": [
+        {
+          "id": "start",
+          "text_key": "vl.dlg.garrick.01",
+          "voice_key": "garrick_01",
+          "choices": [
+            { "label_key": "vl.dlg.garrick.c1", "tag": "story", "set_flag": "Q01_TalkedGarrick", "next": "forge_lesson" },
+            { "label_key": "vl.dlg.garrick.c2", "tag": "forge", "open_ui": "modular_forge" },
+            { "label_key": "vl.dlg.garrick.c3", "tag": "leave" }
+          ]
+        },
+        {
+          "id": "forge_lesson",
+          "text_key": "vl.dlg.garrick.02",
+          "voice_key": "garrick_02",
+          "choices": [
+            { "label_key": "vl.dlg.garrick.c4", "tag": "training", "set_flag": "Q01_TrainingReady" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_lyra",
+      "speaker_name_key": "vl.npc.lyra.name",
+      "speaker_voice": "lyra",
+      "portrait_id": "lyra",
+      "nodes": [
+        {
+          "id": "start",
+          "text_key": "vl.dlg.lyra.01",
+          "voice_key": "lyra_01",
+          "choices": [
+            { "label_key": "vl.dlg.lyra.c1", "tag": "story", "next": "stele_invite", "require_not_flag": "Q01_AptitudeAwakened" },
+            { "label_key": "vl.dlg.lyra.c2", "tag": "companion", "action": "toggle_companion_lyra", "require_flag": "Q01_SolbrookIncident" },
+            { "label_key": "vl.dlg.lyra.c3", "tag": "romance", "next": "campfire_bond", "require_flag": "Q01_SolbrookIncident" },
+            { "label_key": "vl.dlg.lyra.c4", "tag": "leave" }
+          ]
+        },
+        {
+          "id": "stele_invite",
+          "text_key": "vl.dlg.lyra.02",
+          "voice_key": "lyra_02",
+          "choices": [
+            { "label_key": "vl.dlg.lyra.c5", "tag": "story", "set_flag": "Q01_HeadingToStele" }
+          ]
+        },
+        {
+          "id": "campfire_bond",
+          "text_key": "vl.dlg.lyra.03",
+          "voice_key": "lyra_03",
+          "choices": [
+            { "label_key": "vl.dlg.lyra.c6", "tag": "bond", "add_bond": ["lyra", 1] },
+            { "label_key": "vl.dlg.lyra.c7", "tag": "leave" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_aptitude_stele",
+      "speaker_name_key": "vl.obj.moss_stele",
+      "speaker_voice": "echo",
+      "portrait_id": "moss_stele",
+      "nodes": [
+        {
+          "id": "q1",
+          "text_key": "vl.trial.q1",
+          "voice_key": "echo_trial_01",
+          "choices": [
+            { "label_key": "vl.trial.q1.a", "tag": "sword", "aptitude_bias": ["greatsword", "ward_magic"], "next": "q2" },
+            { "label_key": "vl.trial.q1.b", "tag": "sword", "aptitude_bias": ["willow_blade", "life_magic"], "next": "q2" },
+            { "label_key": "vl.trial.q1.c", "tag": "mage", "aptitude_bias": ["offensive_magic", "rapier"], "next": "q2" },
+            { "label_key": "vl.trial.q1.d", "tag": "mage", "aptitude_bias": ["healing_magic", "dual_daggers"], "next": "q2" }
+          ]
+        },
+        {
+          "id": "q2",
+          "text_key": "vl.trial.q2",
+          "voice_key": "echo_trial_02",
+          "choices": [
+            { "label_key": "vl.trial.q2.a", "tag": "sword", "aptitude_bias": ["willow_blade", "rapier"], "next": "q3" },
+            { "label_key": "vl.trial.q2.b", "tag": "sword", "aptitude_bias": ["greatsword", "dual_daggers"], "next": "q3" },
+            { "label_key": "vl.trial.q2.c", "tag": "mage", "aptitude_bias": ["life_magic", "healing_magic"], "next": "q3" },
+            { "label_key": "vl.trial.q2.d", "tag": "mage", "aptitude_bias": ["offensive_magic", "ward_magic"], "next": "q3" }
+          ]
+        },
+        {
+          "id": "q3",
+          "text_key": "vl.trial.q3",
+          "voice_key": "echo_trial_03",
+          "choices": [
+            { "label_key": "vl.trial.q3.a", "tag": "confirm", "set_flag": "Q01_AptitudeAwakened", "open_ui": "aptitude_confirm" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dlg_vaelen_aftermath",
+      "speaker_name_key": "vl.boss.vaelen.name",
+      "speaker_voice": "vaelen",
+      "portrait_id": "vaelen",
+      "nodes": [
+        {
+          "id": "start",
+          "text_key": "vl.dlg.vaelen.01",
+          "voice_key": "vaelen_01",
+          "choices": [
+            { "label_key": "vl.dlg.vaelen.spare", "tag": "mercy", "set_flag": "NPC_Vaelen_Spared", "next": "spared_truth" },
+            { "label_key": "vl.dlg.vaelen.arrest", "tag": "justice", "set_flag": "NPC_Vaelen_Arrested", "next": "arrested_end" }
+          ]
+        },
+        {
+          "id": "spared_truth",
+          "text_key": "vl.dlg.vaelen.02",
+          "voice_key": "vaelen_02",
+          "choices": [
+            { "label_key": "vl.dlg.vaelen.close", "tag": "story", "set_flag": "Q01_VaelenResolved", "grant_item": "vaelen_cipher_letter" }
+          ]
+        },
+        {
+          "id": "arrested_end",
+          "text_key": "vl.dlg.vaelen.03",
+          "voice_key": "vaelen_03",
+          "choices": [
+            { "label_key": "vl.dlg.vaelen.close", "tag": "story", "set_flag": "Q01_VaelenResolved" }
+          ]
+        }
+      ]
+    }
+  ]
+}

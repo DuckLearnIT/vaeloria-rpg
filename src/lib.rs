@@ -1,0 +1,14 @@
+#[path = "../mods/vaeloria/src/vi_vn_data.rs"]
+pub mod vi_vn_data;
+#[path = "../mods/vaeloria/src/vl_core.rs"]
+pub mod vl_core;
+#[path = "../mods/vaeloria/src/vl_world.rs"]
+pub mod vl_world;
+#[path = "../mods/vaeloria/src/vl_combat.rs"]
+pub mod vl_combat;
+#[path = "../mods/vaeloria/src/vl_narrative.rs"]
+pub mod vl_narrative;
+#[path = "../mods/vaeloria/src/vl_dungeons.rs"]
+pub mod vl_dungeons;
+#[path = "../mods/vaeloria/src/vl_ui_pack.rs"]
+pub mod vl_ui_pack;

@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "elements": ["fire", "water", "ice", "lightning", "wind"],
+  "reactions": [
+    {
+      "id": "melt",
+      "pair": ["fire", "ice"],
+      "name_key": "vl.react.melt",
+      "damage_multiplier": 1.65,
+      "stagger_bonus": 15.0,
+      "env_effect": "steam_burst"
+    },
+    {
+      "id": "overload",
+      "pair": ["fire", "lightning"],
+      "name_key": "vl.react.overload",
+      "damage_multiplier": 1.45,
+      "aoe_radius": 3.5,
+      "knockback": 1.2,
+      "stagger_bonus": 32.0
+    },
+    {
+      "id": "freeze",
+      "pair": ["water", "ice"],
+      "name_key": "vl.react.freeze",
+      "damage_multiplier": 1.20,
+      "freeze_duration_ms": 2600,
+      "env_effect": "ice_bridge_on_water"
+    },
+    {
+      "id": "electro_charged",
+      "pair": ["water", "lightning"],
+      "name_key": "vl.react.electro_charged",
+      "damage_multiplier": 1.35,
+      "chain_targets": 3,
+      "chain_radius": 5.0,
+      "rain_bonus": 0.25
+    },
+    {
+      "id": "swirl",
+      "pair": ["wind", "*"],
+      "name_key": "vl.react.swirl",
+      "damage_multiplier": 1.30,
+      "spread_radius": 4.5,
+      "updraft_on_fire": true
+    }
+  ],
+  "wild_resonance_misfires": [
+    {
+      "id": "thermal_shockwave",
+      "conflict_pair": ["fire", "ice"],
+      "name_key": "vl.wild.thermal_shockwave",
+      "push_radius": 5.5,
+      "push_force": 1.6,
+      "caster_self_damage_pct": 0.06,
+      "enemy_damage_mult": 1.4
+    },
+    {
+      "id": "arc_detonation",
+      "conflict_pair": ["lightning", "earth_ward"],
+      "name_key": "vl.wild.arc_detonation",
+      "blind_radius": 4.5,
+      "stagger_all": 40.0,
+      "caster_self_damage_pct": 0.05
+    },
+    {
+      "id": "echo_fracture",
+      "conflict_pair": ["life_tuc", "fire"],
+      "name_key": "vl.wild.echo_fracture",
+      "reveal_secrets_radius": 18.0,
+      "burn_mist_radius": 4.0,
+      "caster_self_damage_pct": 0.04
+    }
+  ]
+}

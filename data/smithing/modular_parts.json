@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "blade_forms": [
+    { "id": "greatsword", "name_key": "vl.forge.form.greatsword", "atk_mult": 1.35, "speed_mult": 0.78, "stagger_mult": 1.55, "reach": 3.4 },
+    { "id": "willow_blade", "name_key": "vl.forge.form.willow_blade", "atk_mult": 1.00, "speed_mult": 1.12, "stagger_mult": 1.05, "parry_window_bonus_ms": 55, "reach": 3.1 },
+    { "id": "rapier", "name_key": "vl.forge.form.rapier", "atk_mult": 0.96, "speed_mult": 1.22, "crit_bonus": 0.14, "bleed_stack": 1, "reach": 3.3 },
+    { "id": "dual_daggers", "name_key": "vl.forge.form.dual_daggers", "atk_mult": 0.85, "speed_mult": 1.48, "backstab_bonus": 0.45, "reach": 2.6 },
+    { "id": "aether_staff", "name_key": "vl.forge.form.aether_staff", "magic_mult": 1.30, "mana_discount": 0.12, "sigil_tolerance_bonus": 0.12, "reach": 2.8 },
+    { "id": "ward_tome", "name_key": "vl.forge.form.ward_tome", "magic_mult": 1.10, "ward_power_bonus": 0.30, "mana_regen_bonus": 0.15, "reach": 2.5 },
+    { "id": "mending_censer", "name_key": "vl.forge.form.mending_censer", "magic_mult": 1.05, "heal_bonus": 0.32, "cleanse_radius": 4.0, "reach": 2.5 },
+    { "id": "loom_compass", "name_key": "vl.forge.form.loom_compass", "magic_mult": 0.95, "life_sense_radius_bonus": 8.0, "echo_insight_bonus": 0.25, "reach": 2.6 }
+  ],
+  "regional_materials": [
+    { "id": "solbrook_iron", "region": "solbrook_border", "tier": 1, "base_atk": 14.0, "durability": 420, "passive_key": "vl.mat.solbrook_iron.passive" },
+    { "id": "aurelia_silverstone", "region": "aurelia", "tier": 2, "base_atk": 22.0, "durability": 680, "passive_key": "vl.mat.aurelia_silverstone.passive", "vs_corrupted_bonus": 0.20 },
+    { "id": "kazenori_jade_steel", "region": "kazenori", "tier": 3, "base_atk": 31.0, "durability": 920, "passive_key": "vl.mat.kazenori_jade_steel.passive", "parry_mana_restore": 10.0 },
+    { "id": "qasir_sun_bronze", "region": "qasir", "tier": 4, "base_atk": 40.0, "durability": 1150, "passive_key": "vl.mat.qasir_sun_bronze.passive", "elemental_reaction_bonus": 0.22 },
+    { "id": "skjold_frost_forged", "region": "skjold", "tier": 5, "base_atk": 50.0, "durability": 1500, "passive_key": "vl.mat.skjold_frost_forged.passive", "stagger_bonus": 0.25 },
+    { "id": "aether_loom_alloy", "region": "aether_rift", "tier": 6, "base_atk": 64.0, "durability": 2200, "passive_key": "vl.mat.aether_loom_alloy.passive", "all_mastery_bonus": 0.20 }
+  ],
+  "aether_stones": [
+    { "id": "ember_core", "element": "fire", "effect_key": "vl.stone.ember_core" },
+    { "id": "frost_tear", "element": "ice", "effect_key": "vl.stone.frost_tear" },
+    { "id": "gale_feather", "element": "wind", "effect_key": "vl.stone.gale_feather" },
+    { "id": "storm_amber", "element": "lightning", "effect_key": "vl.stone.storm_amber" },
+    { "id": "still_dew", "element": "water", "effect_key": "vl.stone.still_dew" }
+  ],
+  "transmog_sets": [
+    { "id": "solbrook_traveler", "region": "solbrook_border", "name_key": "vl.transmog.solbrook_traveler", "unlock_flag": "GAME_STARTED" },
+    { "id": "aurelia_ivory_knight", "region": "aurelia", "name_key": "vl.transmog.aurelia_ivory_knight", "unlock_flag": "REGION_Aurelia_Visited" },
+    { "id": "kazenori_mist_robe", "region": "kazenori", "name_key": "vl.transmog.kazenori_mist_robe", "unlock_flag": "REGION_Kazenori_Visited" },
+    { "id": "qasir_amber_silk", "region": "qasir", "name_key": "vl.transmog.qasir_amber_silk", "unlock_flag": "REGION_Qasir_Visited" },
+    { "id": "skjold_hearth_fur", "region": "skjold", "name_key": "vl.transmog.skjold_hearth_fur", "unlock_flag": "REGION_Skjold_Visited" }
+  ]
+}

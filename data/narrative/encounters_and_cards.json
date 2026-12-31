@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "encounter_director": {
+    "min_cooldown_ticks": 9600,
+    "unique_vignettes": [
+      { "id": "vig_blind_angler", "region": "kazenori", "flag": "VIG_BlindAngler", "desc_key": "vl.vig.blind_angler" },
+      { "id": "vig_wandering_bard", "region": "solbrook_border", "flag": "VIG_WanderingBard", "desc_key": "vl.vig.wandering_bard" },
+      { "id": "vig_false_map_kids", "region": "qasir", "flag": "VIG_FalseMapKids", "desc_key": "vl.vig.false_map_kids" },
+      { "id": "vig_hearth_storyteller", "region": "skjold", "flag": "VIG_HearthStoryteller", "desc_key": "vl.vig.hearth_storyteller" }
+    ],
+    "chain_encounters": [
+      {
+        "id": "chain_broken_cart",
+        "step1_region": "aurelia",
+        "step1_flag": "CHAIN_CartHelped",
+        "step2_region": "qasir",
+        "step2_reward_item": "qasir_sun_bronze_ingot"
+      }
+    ],
+    "nomad_caravan_schedule": {
+      "day_mod_4": ["solbrook_border", "kazenori", "qasir", "skjold"]
+    }
+  },
+  "van_an_cards": [
+    { "id": "card_garrick_anvil", "faction": "solbrook", "power": 5, "row": "melee", "ability": "forge_boost" },
+    { "id": "card_lyra_lantern", "faction": "solbrook", "power": 4, "row": "support", "ability": "heal_row_2" },
+    { "id": "card_aurelia_paladin", "faction": "aurelia", "power": 7, "row": "melee", "ability": "shield" },
+    { "id": "card_kazenori_willow", "faction": "kazenori", "power": 6, "row": "melee", "ability": "parry_counter" },
+    { "id": "card_qasir_alchemist", "faction": "qasir", "power": 5, "row": "ranged", "ability": "burn_enemy_2" },
+    { "id": "card_skjold_jarl", "faction": "skjold", "power": 8, "row": "melee", "ability": "frost_immune" },
+    { "id": "card_vaelen_ash", "faction": "tich_mach", "power": 7, "row": "melee", "ability": "frost_mist" },
+    { "id": "card_cassian_echo", "faction": "tich_mach", "power": 10, "row": "hero", "ability": "clear_weather_and_draw" }
+  ]
+}

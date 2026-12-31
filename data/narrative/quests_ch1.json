@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "quests": [
+    {
+      "id": "q01_lantern_eve",
+      "category": "main",
+      "title_key": "vl.q01.title",
+      "summary_key": "vl.q01.summary",
+      "stages": [
+        { "id": "talk_garrick", "desc_key": "vl.q01.s1", "next_on_flag": "Q01_TalkedGarrick" },
+        { "id": "training_yard", "desc_key": "vl.q01.s2", "next_on_flag": "Q01_TrainingDone" },
+        { "id": "moss_stele_trial", "desc_key": "vl.q01.s3", "next_on_flag": "Q01_AptitudeAwakened" },
+        { "id": "solbrook_incident", "desc_key": "vl.q01.s4", "next_on_flag": "Q01_SolbrookIncident" },
+        { "id": "descend_deepwell", "desc_key": "vl.q01.s5", "next_on_flag": "Q01_DeepwellEntered", "allow_early_complete_flag": "Q01_VaelenDefeated" },
+        { "id": "confront_vaelen", "desc_key": "vl.q01.s6", "next_on_flag": "Q01_VaelenResolved" },
+        { "id": "report_maren", "desc_key": "vl.q01.s7", "complete_on_flag": "Q01_Completed" }
+      ],
+      "rewards": { "xp": 450, "copper": 1800, "insight_shard": "solbrook_resolve", "unlock_quest": "q02_road_to_kazenori" }
+    },
+    {
+      "id": "sq_solbrook_granary",
+      "category": "regional",
+      "title_key": "vl.sq_granary.title",
+      "summary_key": "vl.sq_granary.summary",
+      "approaches": ["combat", "stealth_lockpick", "persuade"],
+      "stages": [
+        { "id": "investigate_mill", "desc_key": "vl.sq_granary.s1", "next_on_flag": "SQ_Granary_TracksFound" },
+        { "id": "resolve_thieves", "desc_key": "vl.sq_granary.s2", "complete_on_flag": "SQ_Granary_Resolved" }
+      ],
+      "rewards": { "xp": 180, "copper": 950, "reputation_solbrook": 20 }
+    },
+    {
+      "id": "cq_lyra_01",
+      "category": "companion",
+      "companion_id": "lyra",
+      "title_key": "vl.cq_lyra1.title",
+      "summary_key": "vl.cq_lyra1.summary",
+      "stages": [
+        { "id": "sketch_overlook", "desc_key": "vl.cq_lyra1.s1", "next_on_flag": "LYRA_SketchSolbrook" },
+        { "id": "campfire_talk", "desc_key": "vl.cq_lyra1.s2", "complete_on_flag": "LYRA_BondQuest1Done" }
+      ],
+      "rewards": { "xp": 200, "bond_lyra": 2, "insight_shard": "cartographer_eye" }
+    },
+    {
+      "id": "guild_hunter_01",
+      "category": "guild",
+      "guild_id": "hunters",
+      "title_key": "vl.guild_h1.title",
+      "summary_key": "vl.guild_h1.summary",
+      "stages": [
+        { "id": "track_moss_stag", "desc_key": "vl.guild_h1.s1", "next_on_flag": "HUNT_MossStag_Tracked" },
+        { "id": "hunt_or_calm", "desc_key": "vl.guild_h1.s2", "complete_on_flag": "HUNT_MossStag_Done" }
+      ],
+      "rewards": { "xp": 260, "copper": 1400, "material": "moss_antler_core" }
+    }
+  ]
+}

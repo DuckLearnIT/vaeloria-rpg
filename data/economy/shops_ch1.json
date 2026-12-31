@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "currency": {
+    "copper_per_silver": 100,
+    "silver_per_gold": 100
+  },
+  "shops": [
+    {
+      "id": "shop_inn",
+      "npc": "innkeeper_bram",
+      "items": [
+        { "id": "farmersdelight:beef_stew", "price_copper": 140, "buff": "max_hp_plus_20_10m" },
+        { "id": "farmersdelight:chicken_soup", "price_copper": 120, "buff": "warmth_and_stamina_regen_10m" },
+        { "id": "vaeloria:solbrook_herb_tea", "price_copper": 95, "buff": "mana_regen_plus_25pct_8m" },
+        { "id": "vaeloria:campfire_kit", "price_copper": 220 }
+      ]
+    },
+    {
+      "id": "shop_apothecary",
+      "npc": "apothecary_elara",
+      "items": [
+        { "id": "vaeloria:crimson_salve", "price_copper": 110 },
+        { "id": "vaeloria:aether_draught", "price_copper": 130 },
+        { "id": "vaeloria:lockpick_bundle_5", "price_copper": 180 }
+      ]
+    },
+    {
+      "id": "shop_general",
+      "npc": "merchant_lin",
+      "items": [
+        { "id": "vaeloria:solbrook_iron_ingot", "price_copper": 260 },
+        { "id": "vaeloria:blueprint_willow_blade", "price_copper": 650 },
+        { "id": "vaeloria:blueprint_loom_compass", "price_copper": 650 },
+        { "id": "vaeloria:homestead_deed_solbrook", "price_copper": 3500 }
+      ]
+    }
+  ],
+  "regional_fishing": {
+    "solbrook_border": ["solbrook_silver_trout", "moss_river_crab"],
+    "aurelia": ["ivory_pike", "golden_carp"],
+    "kazenori": ["jade_mountain_loach", "mist_koi"],
+    "qasir": ["amber_sea_bream", "oasis_glassfish"],
+    "skjold": ["frost_salmon", "hearth_spring_eel"]
+  }
+}

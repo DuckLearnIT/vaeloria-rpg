@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "town": "solbrook_valley",
+  "npcs": [
+    {
+      "id": "garrick",
+      "name_key": "vl.npc.garrick.name",
+      "role_key": "vl.npc.garrick.role",
+      "home_offset": [0, 0, 0],
+      "work_offset": [4, 0, 2],
+      "tavern_offset": [-18, -4, 16],
+      "sleep_after_flag": "Q01_SolbrookIncident",
+      "wake_after_flag": "POSTGAME_TrueEnding",
+      "dialogue_id": "dlg_garrick",
+      "opens_ui": "modular_forge"
+    },
+    {
+      "id": "lyra",
+      "name_key": "vl.npc.lyra.name",
+      "role_key": "vl.npc.lyra.role",
+      "is_companion": true,
+      "companion_id": "lyra",
+      "home_offset": [16, -2, 10],
+      "work_offset": [18, -2, 12],
+      "tavern_offset": [-16, -4, 18],
+      "dialogue_id": "dlg_lyra"
+    },
+    {
+      "id": "elder_maren",
+      "name_key": "vl.npc.maren.name",
+      "role_key": "vl.npc.maren.role",
+      "home_offset": [-6, -4, 24],
+      "work_offset": [0, -4, 26],
+      "tavern_offset": [-14, -4, 16],
+      "dialogue_id": "dlg_elder_maren"
+    },
+    {
+      "id": "innkeeper_bram",
+      "name_key": "vl.npc.bram.name",
+      "role_key": "vl.npc.bram.role",
+      "home_offset": [-20, -4, 14],
+      "work_offset": [-18, -4, 16],
+      "tavern_offset": [-18, -4, 16],
+      "dialogue_id": "dlg_bram",
+      "opens_ui": "shop_inn",
+      "plays_van_an": true
+    },
+    {
+      "id": "apothecary_elara",
+      "name_key": "vl.npc.elara.name",
+      "role_key": "vl.npc.elara.role",
+      "home_offset": [14, -2, 8],
+      "work_offset": [12, -2, 10],
+      "tavern_offset": [-15, -4, 17],
+      "dialogue_id": "dlg_elara",
+      "opens_ui": "shop_apothecary"
+    },
+    {
+      "id": "miller_tomas",
+      "name_key": "vl.npc.tomas.name",
+      "role_key": "vl.npc.tomas.role",
+      "home_offset": [22, -6, -8],
+      "work_offset": [26, -6, -6],
+      "tavern_offset": [-17, -4, 14],
+      "sleep_after_flag": "Q01_SolbrookIncident",
+      "wake_after_flag": "POSTGAME_TrueEnding",
+      "dialogue_id": "dlg_tomas"
+    },
+    {
+      "id": "merchant_lin",
+      "name_key": "vl.npc.lin.name",
+      "role_key": "vl.npc.lin.role",
+      "home_offset": [8, -4, 28],
+      "work_offset": [6, -4, 22],
+      "tavern_offset": [-19, -4, 18],
+      "dialogue_id": "dlg_lin",
+      "opens_ui": "shop_general",
+      "plays_van_an": true
+    },
+    {
+      "id": "guard_cedric",
+      "name_key": "vl.npc.cedric.name",
+      "role_key": "vl.npc.cedric.role",
+      "home_offset": [-28, -4, 4],
+      "work_offset": [-26, -4, 10],
+      "tavern_offset": [-24, -4, 12],
+      "is_guard": true,
+      "region_law": "aurelia",
+      "dialogue_id": "dlg_cedric"
+    },
+    {
+      "id": "fisher_kaito",
+      "name_key": "vl.npc.kaito.name",
+      "role_key": "vl.npc.kaito.role",
+      "home_offset": [10, -6, -18],
+      "work_offset": [6, -6, -20],
+      "tavern_offset": [-16, -4, 15],
+      "dialogue_id": "dlg_kaito",
+      "plays_van_an": true
+    },
+    {
+      "id": "wanderer_orin",
+      "name_key": "vl.npc.orin.name",
+      "role_key": "vl.npc.orin.role",
+      "home_offset": [-10, -4, 34],
+      "work_offset": [-8, -4, 28],
+      "tavern_offset": [-20, -4, 17],
+      "dialogue_id": "dlg_orin",
+      "guild_id": "archaeologists"
+    }
+  ]
+}
