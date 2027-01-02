@@ -1,0 +1,162 @@
+[
+  {
+    "id": "aurelia_solbrook",
+    "name": "Làng Solbrook",
+    "kingdom": "aurelia",
+    "kind": "village",
+    "x": 480,
+    "z": 1090,
+    "y": 68,
+    "excl": 62
+  },
+  {
+    "id": "aurelia_dongvang",
+    "name": "Làng Đồng Vàng",
+    "kingdom": "aurelia",
+    "kind": "village",
+    "x": 340,
+    "z": 790,
+    "y": 71,
+    "excl": 56
+  },
+  {
+    "id": "aurelia_benlieu",
+    "name": "Thị trấn Bến Liễu",
+    "kingdom": "aurelia",
+    "kind": "town",
+    "x": 40,
+    "z": 930,
+    "y": 67,
+    "excl": 74
+  },
+  {
+    "id": "aurelia_bachthanh",
+    "name": "Kinh đô Bạch Thành",
+    "kingdom": "aurelia",
+    "kind": "capital",
+    "x": -350,
+    "z": 716,
+    "y": 94,
+    "excl": 118
+  },
+  {
+    "id": "kazenori_tramay",
+    "name": "Làng Trà Mây",
+    "kingdom": "kazenori",
+    "kind": "village",
+    "x": 1080,
+    "z": 470,
+    "y": 78,
+    "excl": 56
+  },
+  {
+    "id": "kazenori_chaisuong",
+    "name": "Làng Chài Sương",
+    "kingdom": "kazenori",
+    "kind": "village",
+    "x": 1060,
+    "z": -60,
+    "y": 66,
+    "excl": 56
+  },
+  {
+    "id": "kazenori_dengiay",
+    "name": "Thị trấn Đèn Giấy",
+    "kingdom": "kazenori",
+    "kind": "town",
+    "x": 640,
+    "z": -300,
+    "y": 66,
+    "excl": 74
+  },
+  {
+    "id": "kazenori_torii",
+    "name": "Kinh đô Torii",
+    "kingdom": "kazenori",
+    "kind": "capital",
+    "x": 560,
+    "z": 170,
+    "y": 118,
+    "excl": 118
+  },
+  {
+    "id": "qasir_dumuc",
+    "name": "Tiền đồn Du Mục",
+    "kingdom": "qasir",
+    "kind": "village",
+    "x": -860,
+    "z": 390,
+    "y": 78,
+    "excl": 56
+  },
+  {
+    "id": "qasir_chala",
+    "name": "Làng Chà Là",
+    "kingdom": "qasir",
+    "kind": "village",
+    "x": -1130,
+    "z": -10,
+    "y": 70,
+    "excl": 56
+  },
+  {
+    "id": "qasir_chovom",
+    "name": "Thị trấn Chợ Vòm",
+    "kingdom": "qasir",
+    "kind": "town",
+    "x": -800,
+    "z": 0,
+    "y": 74,
+    "excl": 74
+  },
+  {
+    "id": "qasir_hophach",
+    "name": "Kinh đô Hổ Phách",
+    "kingdom": "qasir",
+    "kind": "capital",
+    "x": -500,
+    "z": -90,
+    "y": 78,
+    "excl": 110
+  },
+  {
+    "id": "skjold_thong",
+    "name": "Tiền đồn Thông",
+    "kingdom": "skjold",
+    "kind": "village",
+    "x": -430,
+    "z": -1060,
+    "y": 78,
+    "excl": 56
+  },
+  {
+    "id": "skjold_suoinong",
+    "name": "Làng Suối Nóng",
+    "kingdom": "skjold",
+    "kind": "village",
+    "x": -380,
+    "z": -740,
+    "y": 74,
+    "excl": 56
+  },
+  {
+    "id": "skjold_haidang",
+    "name": "Thị trấn Hải Đăng",
+    "kingdom": "skjold",
+    "kind": "town",
+    "x": 0,
+    "z": -1120,
+    "y": 67,
+    "excl": 74
+  },
+  {
+    "id": "skjold_losuoi",
+    "name": "Pháo đài Lò Sưởi",
+    "kingdom": "skjold",
+    "kind": "capital",
+    "x": 60,
+    "z": -540,
+    "y": 112,
+    "excl": 110
+  }
+]
